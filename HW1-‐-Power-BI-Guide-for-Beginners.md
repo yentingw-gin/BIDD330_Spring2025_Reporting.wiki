@@ -8,7 +8,7 @@ This guide is designed for individuals new to Power BI, especially those buildin
 - **Publish the report**: How to share your finished dashboard with others using Power BI Service
 
 ---
-### Get the data
+### Get The Data
 1. Open Power BI Desktop and click on **Home** > **SQL Server**
 2. In the **SQL Server database** window:
    - Enter the server name (e.g., servername.database.windows.net)
@@ -24,7 +24,7 @@ This guide is designed for individuals new to Power BI, especially those buildin
 ![Power BI - Get Data via Server](https://github.com/yentingw-gin/BIDD330_Spring2025/blob/main/PowerBi_GetData.png)
 
 ---
-### Build the data model
+### Build The Data Model
 1. Go to **Model View**, then click **Manage relationships**
 2. Click **New relationship** in the **Manage relationships** window 
 3. In the **New relationship** window: 
@@ -87,7 +87,7 @@ This guide is designed for individuals new to Power BI, especially those buildin
 
 
 ---
-### Work with visuals
+### Work With Visuals
 1. Go to **Report View**
 2. Choose a visual from the **Visualizations** pane (e.g., bar chart, pie chart, table)
 3. Drag fields and measures into **Axis**, **Values**, or **Legend areas**
@@ -95,7 +95,7 @@ This guide is designed for individuals new to Power BI, especially those buildin
 
 ![Power BI - Work with Visuals](https://github.com/yentingw-gin/BIDD330_Spring2025/blob/main/PowerBi_WorkWithVisuals.png)
 ---
-### Publish the report
+### Publish The Report
 1. Save your .pbix file
 2. Click **Home** > **Publish**
 3. Sign in with your Power BI account.
