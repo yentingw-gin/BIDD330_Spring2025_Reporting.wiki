@@ -88,9 +88,18 @@ This guide is designed for individuals new to Power BI, especially those buildin
 
 ---
 ### Work with visuals
+1. Go to **Report View**
+2. Choose a visual from the **Visualizations** pane (e.g., bar chart, pie chart, table)
+3. Drag fields and measures into **Axis**, **Values**, or **Legend areas**
+4. Customize the appearance of the visual using the **Format Visual** pane
 
+![Power BI - Work with Visuals](https://github.com/yentingw-gin/BIDD330_Spring2025/blob/main/PowerBi_WorkWithVisuals.png)
 ---
 ### Publish the report
+1. Save your .pbix file
+2. Click **Home** > **Publish**
+3. Sign in with your Power BI account.
+4. Select a **workspace** in Power BI Service.
 
 ---
 ### Final Notes
