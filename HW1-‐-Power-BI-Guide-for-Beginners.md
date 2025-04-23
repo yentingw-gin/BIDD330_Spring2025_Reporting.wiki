@@ -37,7 +37,7 @@ This guide is designed for individuals new to Power BI, especially those buildin
 ![Power BI - Build the Data Model](https://github.com/yentingw-gin/BIDD330_Spring2025/blob/main/PowerBi_BuildDataModel.png)
 
 ---
-### Create and organize measures
+### Create And Organize measures
 1. Watch this video on how to organize measures with a table for easy access
 2. Select the mesure table created in Step 1, then click **New Measure**
 3. Enter the DAX code to create your measure:
