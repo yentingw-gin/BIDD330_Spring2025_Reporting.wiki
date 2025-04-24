@@ -39,4 +39,7 @@ The Flerlage Twins' blog is a must-read for Tableau users. The site is packed wi
 ### 4. [Information is Beautiful](https://informationisbeautiful.net/)
 This website is good source for infographic inspiration. It showcases a wide variety of beautiful visualizations that turn complex topics into clear, engaging visuals. It’s a great place to explore creative layout ideas, color palettes, and visual storytelling techniques—perfect for sparking ideas when designing dashboards or data presentations.
 
+#### Intresting Reads
+- [Three Years of the Russian-Ukraine War](https://informationisbeautiful.net/visualizations/ukraine-russian-war-infographics-data-visuals/#two-years)
+
 
