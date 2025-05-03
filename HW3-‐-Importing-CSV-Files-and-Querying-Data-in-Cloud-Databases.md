@@ -35,6 +35,18 @@ There are several ways to upload a CSV file to a cloud database. For example, a 
 -------
 ### Python (in Jupyter Notebook)
 
+          
+      import pyodbc 
+      conn = pyodbc.connect('DRIVER={SQL Server};SERVER=uwc-studentsql.continuum.uw.edu\\uwcbiddsql;DATABASE=gold_ytwang;UID=BICert;PWD=BICert')
+      ###conn = pyodbc.connect('DRIVER={ODBC Driver 18 for SQL Server};SERVER=test;DATABASE=test;UID=user;PWD=password')
+
+      cursor = conn.cursor()
+      cursor.execute("SELECT TOP 10 * FROM [dbo].[unemployment_raw]")
+      for i in cursor:
+          print(i)
+
+
+
 -------
 ### Databricks (Spark)
 
