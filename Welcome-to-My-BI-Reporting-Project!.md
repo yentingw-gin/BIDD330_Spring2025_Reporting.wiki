@@ -6,4 +6,4 @@ I hope you find something useful here.
 
 Happy analyzing!
 
-![Reporting Project](https://github.com/yentingw-gin/BIDD330_Spring2025/blob/main/ReportingProject.svg)
+![Reporting Project](https://github.com/yentingw-gin/BIDD330_Spring2025_Reporting/blob/main/Images/ReportingProject.svg)
