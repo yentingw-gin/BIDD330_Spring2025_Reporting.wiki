@@ -27,23 +27,31 @@ There are several ways to upload a CSV file to a cloud database. For example, a 
 
 ![Uploading CSV via SSMS](https://github.com/yentingw-gin/BIDD330_Spring2025_Reporting/blob/main/Images/UploadingCSV_SSMS.png)
 
-#### Uploading Local Databases to Cloud
-
-
+#### Backing up Local Instances & Uploading them to Cloud
+1. Right-click on the database to upload, select **Tasks** > **Export Data-tier Application**
+2. In the **Export Setting** window, click *Brwose* to specify the local disk
+3. Click **Next** to review the summary and hit **Finish**
+4. Connect to the cloud server
+5. In the **Object Explorer** window, right-click on **Databases** and select **Import Data-tier Application** > **Next**
+6. In the **Import Settings** window, select the backup file you've exported. 
+7. Review the **Database Settings** and **Summary***, click **Finish**
 
 
 -------
 ### Python (in Jupyter Notebook)
 
           
-      import pyodbc 
-      conn = pyodbc.connect('DRIVER={SQL Server};SERVER=uwc-studentsql.continuum.uw.edu\\uwcbiddsql;DATABASE=gold_ytwang;UID=BICert;PWD=BICert')
-      ###conn = pyodbc.connect('DRIVER={ODBC Driver 18 for SQL Server};SERVER=test;DATABASE=test;UID=user;PWD=password')
+    import pyodbc
+    conn = pyodbc.connect(
+        'DRIVER={SQL Server};SERVER=uwc-studentsql.continuum.uw.edu\\uwcbiddsql;DATABASE=gold_ytwang;UID=BICert;PWD=BICert'
+        )
 
-      cursor = conn.cursor()
-      cursor.execute("SELECT TOP 10 * FROM [dbo].[unemployment_raw]")
-      for i in cursor:
-          print(i)
+
+    cursor = conn.cursor()
+    cursor.execute("SELECT TOP 10 * FROM [dbo].[unemployment_raw]")
+    for i in cursor:
+        print(i)
+
 
 
 
