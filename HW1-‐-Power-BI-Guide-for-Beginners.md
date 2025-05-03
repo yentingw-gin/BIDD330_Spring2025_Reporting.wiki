@@ -21,7 +21,7 @@ This guide is designed for individuals new to Power BI, especially those buildin
 4. Click **Load**
    - Use **Transform Data** if you need to clean or filter data before loading
 
-![Power BI - Get Data via Server](https://github.com/yentingw-gin/BIDD330_Spring2025/blob/main/PowerBi_GetData.png)
+![Power BI - Get Data via Server](https://github.com/yentingw-gin/BIDD330_Spring2025_Reporting/blob/main/Images/PowerBi_GetData.png)
 
 ---
 ### Build The Data Model
@@ -34,7 +34,7 @@ This guide is designed for individuals new to Power BI, especially those buildin
 3. When you've finished designing the model, click **Save** in the **Manage relationships** window 
 4. Review the **Entity Relationship (ER) Diagram** automatically generated in Power BI.
 
-![Power BI - Build the Data Model](https://github.com/yentingw-gin/BIDD330_Spring2025/blob/main/PowerBi_BuildDataModel.png)
+![Power BI - Build the Data Model](https://github.com/yentingw-gin/BIDD330_Spring2025_Reporting/blob/main/Images/PowerBi_BuildDataModel.png)
 
 ---
 ### Create And Organize Measures
@@ -93,7 +93,7 @@ This guide is designed for individuals new to Power BI, especially those buildin
 3. Drag fields and measures into **Axis**, **Values**, or **Legend areas**
 4. Customize the appearance of the visual using the **Format Visual** pane
 
-![Power BI - Work with Visuals](https://github.com/yentingw-gin/BIDD330_Spring2025/blob/main/PowerBi_WorkWithVisuals.png)
+![Power BI - Work with Visuals](https://github.com/yentingw-gin/BIDD330_Spring2025_Reporting/blob/main/Images/PowerBi_WorkWithVisuals.png)
 ---
 ### Publish The Report
 1. Save your .pbix file
